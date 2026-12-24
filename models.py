@@ -3,13 +3,17 @@ from decimal import Decimal
 from typing import Optional
 
 from sqlalchemy import (
+    Boolean,
+    CheckConstraint,
     DateTime,
     Enum,
     ForeignKey,
     Identity,
+    Index,
     Integer,
     Numeric,
     String,
+    func,
     text,
 )
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
@@ -17,6 +21,35 @@ from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
 class HotelBase(DeclarativeBase):
     pass
+
+
+class HotelUser(HotelBase):
+    __tablename__ = "hotel_users"
+    __table_args__ = (
+        CheckConstraint("role IN ('owner', 'user')", name="ck_hotel_users_role"),
+        Index("uq_hotel_users_email", "email", unique=True),
+        Index(
+            "uq_hotel_users_single_owner",
+            "role",
+            unique=True,
+            postgresql_where=text("role = 'owner'"),
+            sqlite_where=text("role = 'owner'"),
+        ),
+    )
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    name: Mapped[str] = mapped_column(String(120), nullable=False)
+    email: Mapped[str] = mapped_column(String(254), nullable=False)
+    password_hash: Mapped[str] = mapped_column(String(255), nullable=False)
+    role: Mapped[str] = mapped_column(
+        String(20), nullable=False, default="user", server_default="user"
+    )
+    is_active: Mapped[bool] = mapped_column(
+        Boolean, nullable=False, default=True, server_default=text("true")
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), nullable=False, server_default=func.now()
+    )
 
 
 class Branch(HotelBase):
