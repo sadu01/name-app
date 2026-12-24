@@ -9,6 +9,7 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
 
+from auth import require_hotel_api_access
 from hotel_database import get_hotel_db
 from routers import (
     branch,
@@ -20,6 +21,7 @@ from routers import (
     payments,
     staff,
     tables,
+    auth as auth_router,
 )
 
 
@@ -57,8 +59,9 @@ app.add_middleware(
     allow_origins=_allowed_origins(),
     allow_credentials=False,
     allow_methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],
-    allow_headers=["Content-Type"],
+    allow_headers=["Authorization", "Content-Type"],
 )
+app.include_router(auth_router.router)
 for hotel_router in (
     branch.router,
     cheff_items.router,
@@ -70,7 +73,10 @@ for hotel_router in (
     staff.router,
     tables.router,
 ):
-    app.include_router(hotel_router)
+    app.include_router(
+        hotel_router,
+        dependencies=[Depends(require_hotel_api_access)],
+    )
 
 
 @app.exception_handler(RequestValidationError)
