@@ -4,8 +4,8 @@ from alembic import context
 from sqlalchemy import create_engine
 from sqlalchemy.pool import NullPool
 
-from database import DATABASE_URL
-from main import Base
+from database import Base, DATABASE_URL
+import legacy_models  # Registers retained table mappings in Base.metadata for Alembic.
 
 config = context.config
 if config.config_file_name is not None:
