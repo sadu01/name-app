@@ -8,7 +8,7 @@ from alembic.config import Config
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def test_authentication_migration_preserves_existing_database_rows(tmp_path):
+def test_historical_migrations_preserve_existing_database_rows_and_schema(tmp_path):
     database_path = tmp_path / "existing.sqlite3"
     connection = sqlite3.connect(database_path)
     connection.executescript(
