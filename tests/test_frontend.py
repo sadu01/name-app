@@ -16,23 +16,32 @@ class IdCollector(HTMLParser):
         self.ids.update(value for key, value in attrs if key == "id")
 
 
-def test_frontend_exposes_auth_controls_and_uses_memory_only_tokens():
+def test_frontend_keeps_public_blog_crud_without_authentication():
     html = (ROOT / "frontend" / "index.html").read_text()
     script = (ROOT / "frontend" / "script.js").read_text()
     parser = IdCollector()
     parser.feed(html)
 
-    assert {"loginForm", "registerForm", "logoutBtn", "currentUser"} <= parser.ids
+    assert {"blogForm", "blogList", "detailsUpdateBtn", "detailsDeleteBtn"} <= parser.ids
     assert "form" in parser.tags
-    assert "data-toggle-password" in html
-    assert 'id="registerMobileNumber" name="mobile_number" type="tel"' in html
-    assert 'maxlength="15"' in html
-    assert 'pattern="\\+?[0-9]{1,15}"' in html
-    assert "Object.fromEntries(new FormData(registerForm))" in script
-    assert "Authorization" in script and "Bearer ${accessToken}" in script
-    assert "credentials: 'include'" in script
-    assert "window.location.hostname" in script
+    assert not {
+        "loginForm",
+        "registerForm",
+        "logoutBtn",
+        "currentUser",
+        "mobileNumberForm",
+    } & parser.ids
+    assert "http://127.0.0.1:8000" in script
+    assert "apiRequest(path" in script
+    assert "authenticatedRequest" not in script
+    assert "Authorization" not in script
+    assert "Bearer " not in script
+    assert "/login" not in script
+    assert "/register" not in script
+    assert "/logout" not in script
+    assert "/refresh" not in script
+    assert "/csrf" not in script
+    assert "credentials" not in script
+    assert "currentUser" not in script
     assert "localStorage" not in script
     assert "sessionStorage" not in script
-    assert "Number(blog.user_id) === Number(currentUser.id)" in script
-    assert "user_id: Number(" not in script

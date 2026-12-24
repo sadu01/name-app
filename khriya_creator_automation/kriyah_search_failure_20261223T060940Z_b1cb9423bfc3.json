@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2026-12-23T06:09:40+00:00",
+  "combination_id": "b1cb9423bfc3b2e3e7cf24fd4c155cf35afa6cc6a428149769203fc0ffe2c5cd",
+  "country": "India",
+  "state": "Andaman and Nicobar Islands",
+  "city": "Port Blair",
+  "niche": "Finance & Economics",
+  "follower_preset": "Mega",
+  "status": "FAILED",
+  "error_message": "Creator search remained pending after the bounded timeout.",
+  "page_url": "https://app.kriyah.ai/[REDACTED]/creators",
+  "screenshot_path": "/Users/sadupavankumar/name_app/khriya_creator_automation/kriyah_search_failure_20261223T060940Z_b1cb9423bfc3.png",
+  "screenshot_error": null
+}

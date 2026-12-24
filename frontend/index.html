@@ -11,76 +11,13 @@
       <header class="page-header">
         <h1>My Blogs</h1>
         <div class="header-actions">
-          <span id="currentUser" class="hidden" aria-live="polite"></span>
-          <button id="logoutBtn" class="secondary-btn hidden" type="button">Log out</button>
           <button id="refreshBtn" class="secondary-btn" type="button">Refresh</button>
         </div>
       </header>
 
       <div id="message" class="message" aria-live="polite"></div>
 
-      <section id="authPanel" class="form-panel auth-panel">
-        <div class="auth-forms">
-          <form id="loginForm">
-            <h2>Log in</h2>
-            <div class="field">
-              <label for="loginIdentifier">Username or email</label>
-              <input id="loginIdentifier" name="username" type="text" autocomplete="username" required />
-            </div>
-            <div class="field">
-              <label for="loginPassword">Password</label>
-              <div class="password-field">
-                <input id="loginPassword" name="password" type="password" autocomplete="current-password" required />
-                <button class="secondary-btn password-toggle" type="button" data-toggle-password="loginPassword">Show</button>
-              </div>
-            </div>
-            <button id="loginBtn" type="submit" class="primary-btn">Log in</button>
-          </form>
-
-          <form id="registerForm">
-            <h2>Create an account</h2>
-            <div class="field">
-              <label for="registerName">Name</label>
-              <input id="registerName" name="name" type="text" maxlength="100" autocomplete="name" required />
-            </div>
-            <div class="field">
-              <label for="registerUsername">Username</label>
-              <input id="registerUsername" name="username" type="text" minlength="3" maxlength="30" autocomplete="username" required />
-            </div>
-            <div class="field">
-              <label for="registerEmail">Email</label>
-              <input id="registerEmail" name="email" type="email" maxlength="254" autocomplete="email" required />
-            </div>
-            <div class="field">
-              <label for="registerMobileNumber">Mobile number (optional)</label>
-              <input id="registerMobileNumber" name="mobile_number" type="tel" maxlength="15" pattern="\+?[0-9]{1,15}" autocomplete="tel" inputmode="tel" title="Use digits and an optional leading + (maximum 15 characters)." />
-            </div>
-            <div class="field">
-              <label for="registerPassword">Password (at least 12 characters)</label>
-              <div class="password-field">
-                <input id="registerPassword" name="password" type="password" minlength="12" maxlength="128" autocomplete="new-password" required />
-                <button class="secondary-btn password-toggle" type="button" data-toggle-password="registerPassword">Show</button>
-              </div>
-            </div>
-            <button id="registerBtn" type="submit" class="primary-btn">Register</button>
-          </form>
-        </div>
-      </section>
-
-      <section id="profilePanel" class="form-panel hidden" aria-labelledby="profileTitle">
-        <h2 id="profileTitle">Your account</h2>
-        <form id="mobileNumberForm">
-          <div class="field">
-            <label for="profileMobileNumber">Mobile number</label>
-            <input id="profileMobileNumber" name="mobile_number" type="tel" maxlength="20" pattern="\+?[0-9]{1,20}" autocomplete="tel" inputmode="tel" title="Use digits and an optional leading + (maximum 20 characters)." />
-          </div>
-          <div class="form-actions">
-            <button id="saveMobileNumberBtn" class="primary-btn" type="submit">Save mobile number</button>
-          </div>
-        </form>
-      </section>
-
-      <section id="blogFormPanel" class="form-panel hidden">
+      <section id="blogFormPanel" class="form-panel">
         <h2 id="formTitle">Create Blog</h2>
         <form id="blogForm">
           <input type="hidden" id="blogId" />
@@ -177,8 +114,8 @@
         </header>
         <dl id="detailsList" class="details-list"></dl>
         <div class="dialog-actions">
-          <button id="detailsUpdateBtn" class="edit-btn hidden" type="button">Update</button>
-          <button id="detailsDeleteBtn" class="delete-btn hidden" type="button">Delete</button>
+          <button id="detailsUpdateBtn" class="edit-btn" type="button">Update</button>
+          <button id="detailsDeleteBtn" class="delete-btn" type="button">Delete</button>
           <button id="closeDetailsBtn" class="secondary-btn" type="button">Close</button>
         </div>
       </div>

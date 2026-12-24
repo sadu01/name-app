@@ -1,0 +1,717 @@
+{
+  "country": "India",
+  "total_states_discovered": 36,
+  "state_options": [
+    "Andaman and Nicobar Islands",
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
+    "Bihar",
+    "Chandigarh",
+    "Chhattisgarh",
+    "Dadra and Nagar Haveli and Daman and Diu",
+    "Delhi",
+    "Goa",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Ladakh",
+    "Lakshadweep",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Odisha",
+    "Puducherry",
+    "Punjab",
+    "Rajasthan",
+    "Sikkim",
+    "Tamil Nadu",
+    "Telangana",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+  ],
+  "discovery_status": "completed",
+  "discovery_error": null,
+  "completed_states": {
+    "Andaman and Nicobar Islands": {
+      "status": "completed",
+      "city_count": 1,
+      "cities": [
+        "Port Blair"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Andhra Pradesh": {
+      "status": "completed",
+      "city_count": 19,
+      "cities": [
+        "Amaravati",
+        "Anantapur",
+        "Chittoor",
+        "Eluru",
+        "Guntur",
+        "Kadapa",
+        "Kakinada",
+        "Kurnool",
+        "Machilipatnam",
+        "Madanapalle",
+        "Nandyal",
+        "Nellore",
+        "Ongole",
+        "Rajahmundry",
+        "Srikakulam",
+        "Tirupati",
+        "Vijayawada",
+        "Visakhapatnam",
+        "Vizianagaram"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Arunachal Pradesh": {
+      "status": "completed",
+      "city_count": 5,
+      "cities": [
+        "Itanagar",
+        "Naharlagun",
+        "Pasighat",
+        "Tawang",
+        "Ziro"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Assam": {
+      "status": "completed",
+      "city_count": 10,
+      "cities": [
+        "Bongaigaon",
+        "Dibrugarh",
+        "Guwahati",
+        "Jorhat",
+        "Karimganj",
+        "Nagaon",
+        "Silchar",
+        "Sivasagar",
+        "Tezpur",
+        "Tinsukia"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Bihar": {
+      "status": "completed",
+      "city_count": 12,
+      "cities": [
+        "Arrah",
+        "Begusarai",
+        "Bhagalpur",
+        "Bihar Sharif",
+        "Chhapra",
+        "Darbhanga",
+        "Gaya",
+        "Katihar",
+        "Munger",
+        "Muzaffarpur",
+        "Patna",
+        "Purnia"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Chandigarh": {
+      "status": "completed",
+      "city_count": 1,
+      "cities": [
+        "Chandigarh"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Chhattisgarh": {
+      "status": "completed",
+      "city_count": 8,
+      "cities": [
+        "Ambikapur",
+        "Bhilai",
+        "Bilaspur",
+        "Durg",
+        "Jagdalpur",
+        "Korba",
+        "Raipur",
+        "Rajnandgaon"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Dadra and Nagar Haveli and Daman and Diu": {
+      "status": "completed",
+      "city_count": 3,
+      "cities": [
+        "Daman",
+        "Diu",
+        "Silvassa"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Delhi": {
+      "status": "completed",
+      "city_count": 2,
+      "cities": [
+        "Delhi",
+        "New Delhi"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Goa": {
+      "status": "completed",
+      "city_count": 5,
+      "cities": [
+        "Mapusa",
+        "Margao",
+        "Panaji",
+        "Ponda",
+        "Vasco da Gama"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Gujarat": {
+      "status": "completed",
+      "city_count": 22,
+      "cities": [
+        "Ahmedabad",
+        "Anand",
+        "Bharuch",
+        "Bhavnagar",
+        "Dahod",
+        "Dwarka",
+        "Gandhidham",
+        "Gandhinagar",
+        "Godhra",
+        "Jamnagar",
+        "Junagadh",
+        "Mehsana",
+        "Morbi",
+        "Nadiad",
+        "Palanpur",
+        "Patan",
+        "Rajkot",
+        "Surat",
+        "Surendranagar",
+        "Vadodara",
+        "Valsad",
+        "Vapi"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Haryana": {
+      "status": "completed",
+      "city_count": 13,
+      "cities": [
+        "Ambala",
+        "Bhiwani",
+        "Faridabad",
+        "Gurugram",
+        "Hisar",
+        "Karnal",
+        "Kurukshetra",
+        "Panchkula",
+        "Panipat",
+        "Rohtak",
+        "Sirsa",
+        "Sonipat",
+        "Yamunanagar"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Himachal Pradesh": {
+      "status": "completed",
+      "city_count": 7,
+      "cities": [
+        "Dharamshala",
+        "Kullu",
+        "Manali",
+        "Mandi",
+        "Shimla",
+        "Solan",
+        "Una"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Jammu and Kashmir": {
+      "status": "completed",
+      "city_count": 4,
+      "cities": [
+        "Anantnag",
+        "Baramulla",
+        "Jammu",
+        "Srinagar"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Jharkhand": {
+      "status": "completed",
+      "city_count": 7,
+      "cities": [
+        "Bokaro",
+        "Deoghar",
+        "Dhanbad",
+        "Giridih",
+        "Hazaribagh",
+        "Jamshedpur",
+        "Ranchi"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Karnataka": {
+      "status": "completed",
+      "city_count": 16,
+      "cities": [
+        "Ballari",
+        "Belagavi",
+        "Bengaluru",
+        "Bidar",
+        "Davanagere",
+        "Dharwad",
+        "Hassan",
+        "Hubballi",
+        "Kalaburagi",
+        "Mangaluru",
+        "Mysuru",
+        "Raichur",
+        "Shivamogga",
+        "Tumakuru",
+        "Udupi",
+        "Vijayapura"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Kerala": {
+      "status": "completed",
+      "city_count": 11,
+      "cities": [
+        "Alappuzha",
+        "Kannur",
+        "Kasaragod",
+        "Kochi",
+        "Kollam",
+        "Kottayam",
+        "Kozhikode",
+        "Malappuram",
+        "Palakkad",
+        "Thiruvananthapuram",
+        "Thrissur"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Ladakh": {
+      "status": "completed",
+      "city_count": 2,
+      "cities": [
+        "Kargil",
+        "Leh"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Lakshadweep": {
+      "status": "completed",
+      "city_count": 1,
+      "cities": [
+        "Kavaratti"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Madhya Pradesh": {
+      "status": "completed",
+      "city_count": 12,
+      "cities": [
+        "Bhopal",
+        "Dewas",
+        "Gwalior",
+        "Indore",
+        "Jabalpur",
+        "Katni",
+        "Ratlam",
+        "Rewa",
+        "Sagar",
+        "Satna",
+        "Singrauli",
+        "Ujjain"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Maharashtra": {
+      "status": "completed",
+      "city_count": 19,
+      "cities": [
+        "Ahmednagar",
+        "Akola",
+        "Amravati",
+        "Aurangabad",
+        "Chandrapur",
+        "Dhule",
+        "Jalgaon",
+        "Kolhapur",
+        "Latur",
+        "Mumbai",
+        "Nagpur",
+        "Nanded",
+        "Nashik",
+        "Navi Mumbai",
+        "Pune",
+        "Sangli",
+        "Satara",
+        "Solapur",
+        "Thane"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Manipur": {
+      "status": "completed",
+      "city_count": 3,
+      "cities": [
+        "Bishnupur",
+        "Imphal",
+        "Thoubal"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Meghalaya": {
+      "status": "completed",
+      "city_count": 3,
+      "cities": [
+        "Jowai",
+        "Shillong",
+        "Tura"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Mizoram": {
+      "status": "completed",
+      "city_count": 2,
+      "cities": [
+        "Aizawl",
+        "Lunglei"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Nagaland": {
+      "status": "completed",
+      "city_count": 3,
+      "cities": [
+        "Dimapur",
+        "Kohima",
+        "Mokokchung"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Odisha": {
+      "status": "completed",
+      "city_count": 9,
+      "cities": [
+        "Balasore",
+        "Baripada",
+        "Berhampur",
+        "Bhadrak",
+        "Bhubaneswar",
+        "Cuttack",
+        "Puri",
+        "Rourkela",
+        "Sambalpur"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Puducherry": {
+      "status": "completed",
+      "city_count": 2,
+      "cities": [
+        "Karaikal",
+        "Puducherry"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Punjab": {
+      "status": "completed",
+      "city_count": 10,
+      "cities": [
+        "Amritsar",
+        "Bathinda",
+        "Firozpur",
+        "Hoshiarpur",
+        "Jalandhar",
+        "Ludhiana",
+        "Moga",
+        "Mohali",
+        "Pathankot",
+        "Patiala"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Rajasthan": {
+      "status": "completed",
+      "city_count": 24,
+      "cities": [
+        "Ajmer",
+        "Alwar",
+        "Banswara",
+        "Barmer",
+        "Bharatpur",
+        "Bhilwara",
+        "Bikaner",
+        "Bundi",
+        "Churu",
+        "Dholpur",
+        "Dungarpur",
+        "Jaipur",
+        "Jaisalmer",
+        "Jhunjhunu",
+        "Jodhpur",
+        "Kota",
+        "Mount Abu",
+        "Nagaur",
+        "Pali",
+        "Sawai Madhopur",
+        "Sikar",
+        "Sri Ganganagar",
+        "Tonk",
+        "Udaipur"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Sikkim": {
+      "status": "completed",
+      "city_count": 3,
+      "cities": [
+        "Gangtok",
+        "Gyalshing",
+        "Namchi"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Tamil Nadu": {
+      "status": "completed",
+      "city_count": 20,
+      "cities": [
+        "Chennai",
+        "Coimbatore",
+        "Cuddalore",
+        "Dharmapuri",
+        "Dindigul",
+        "Erode",
+        "Kanchipuram",
+        "Madurai",
+        "Mahabalipuram",
+        "Nagapattinam",
+        "Nagercoil",
+        "Ooty",
+        "Pudukkottai",
+        "Salem",
+        "Thanjavur",
+        "Thoothukudi",
+        "Tiruchirappalli",
+        "Tirunelveli",
+        "Tiruvallur",
+        "Vellore"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Telangana": {
+      "status": "completed",
+      "city_count": 9,
+      "cities": [
+        "Adilabad",
+        "Hyderabad",
+        "Karimnagar",
+        "Khammam",
+        "Mahbubnagar",
+        "Nizamabad",
+        "Ramagundam",
+        "Secunderabad",
+        "Warangal"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Tripura": {
+      "status": "completed",
+      "city_count": 3,
+      "cities": [
+        "Agartala",
+        "Dharmanagar",
+        "Udaipur (Tripura)"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Uttar Pradesh": {
+      "status": "completed",
+      "city_count": 21,
+      "cities": [
+        "Agra",
+        "Aligarh",
+        "Ayodhya",
+        "Azamgarh",
+        "Bareilly",
+        "Firozabad",
+        "Ghaziabad",
+        "Ghazipur",
+        "Gorakhpur",
+        "Jhansi",
+        "Kanpur",
+        "Lucknow",
+        "Mathura",
+        "Meerut",
+        "Mirzapur",
+        "Moradabad",
+        "Muzaffarnagar",
+        "Noida",
+        "Prayagraj",
+        "Saharanpur",
+        "Varanasi"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "Uttarakhand": {
+      "status": "completed",
+      "city_count": 7,
+      "cities": [
+        "Dehradun",
+        "Haldwani",
+        "Haridwar",
+        "Nainital",
+        "Rishikesh",
+        "Roorkee",
+        "Rudrapur"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    },
+    "West Bengal": {
+      "status": "completed",
+      "city_count": 10,
+      "cities": [
+        "Asansol",
+        "Bardhaman",
+        "Darjeeling",
+        "Durgapur",
+        "Haldia",
+        "Howrah",
+        "Kharagpur",
+        "Kolkata",
+        "Malda",
+        "Siliguri"
+      ],
+      "state_selection_verified": true,
+      "city_section_updated": true,
+      "city_options_scope_verified": true,
+      "city_traversal_complete": true
+    }
+  },
+  "failed_states": {},
+  "total_unique_cities_discovered": 309
+}
